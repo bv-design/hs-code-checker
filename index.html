@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HS Code Checker — Санкции ЕС / РФ</title>
+  <link rel="stylesheet" href="src/style.css">
+  <link rel="icon" type="image/svg+xml" href="src/favicon.svg">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">HS Code Checker</span>
+        </div>
+        <div class="header-meta">
+          Товар движется в сторону <strong>Российской Федерации</strong>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="search-section">
+        <div class="search-label">Введите код ТН ВЭД / HS Code</div>
+        <div class="search-row">
+          <input
+            id="hsInput"
+            class="search-input"
+            type="text"
+            placeholder="например: 8482500009"
+            maxlength="12"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button class="search-btn" onclick="checkCode()">
+            <span>Проверить</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="search-hint">
+          Поиск ведётся по уровням: 10 → 8 → 6 → 4 знака. Источники: Reg. (EU) 833/2014 + Alta.ru.
+        </div>
+
+        <div class="examples-section">
+          <span class="examples-label">Примеры кодов под санкциями:</span>
+          <div class="chips">
+            <button class="chip" onclick="setCode('8482500009')">8482500009</button>
+            <button class="chip" onclick="setCode('7225406000')">7225406000</button>
+            <button class="chip" onclick="setCode('8471300000')">8471300000</button>
+            <button class="chip" onclick="setCode('8803300000')">8803300000</button>
+            <button class="chip" onclick="setCode('2710199900')">2710199900</button>
+            <button class="chip" onclick="setCode('8542310000')">8542310000</button>
+            <button class="chip" onclick="setCode('9014200000')">9014200000</button>
+            <button class="chip" onclick="setCode('8411910000')">8411910000</button>
+            <button class="chip" onclick="setCode('8537109800')">8537109800</button>
+            <button class="chip" onclick="setCode('8906109000')">8906109000</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="resultArea" class="result-area"></section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>Информация носит справочный характер. Для принятия решений обращайтесь к таможенному консультанту.</span>
+        <div class="footer-links">
+          <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014R0833" target="_blank" rel="noopener">EUR-Lex 833/2014</a>
+          <span class="footer-sep">·</span>
+          <a href="https://www.alta.ru/tnved/forbidden_codes/" target="_blank" rel="noopener">Alta.ru</a>
+          <span class="footer-sep">·</span>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="src/data.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
