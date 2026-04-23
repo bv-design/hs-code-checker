@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0e0f11"/>
+  <path d="M16 4 L26 9.5 L26 22.5 L16 28 L6 22.5 L6 9.5 Z" fill="none" stroke="#4a8fd4" stroke-width="1.5"/>
+  <text x="16" y="21" font-family="monospace" font-size="11" font-weight="600" fill="#4a8fd4" text-anchor="middle">HS</text>
+</svg>
